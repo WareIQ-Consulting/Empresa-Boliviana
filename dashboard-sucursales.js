@@ -18,7 +18,7 @@ function dashboardEjecutivo(){
 
         <p>
 
-            Resumen general de todas las sucursales.
+            Resumen general de todas las Agencias a la fecha del mes en curso.  HORAS DE ACTUALIZACION - 10 AM - 12PM - 14PM
 
         </p>
 
@@ -26,33 +26,33 @@ function dashboardEjecutivo(){
 
             <div class="kpi-card">
 
-                <h2>4</h2>
+                <h2>756.300,00</h2>
 
-                <span>Sucursales Activas</span>
-
-            </div>
-
-            <div class="kpi-card">
-
-                <h2>96%</h2>
-
-                <span>Cumplimiento</span>
+                <span>Valor de agencias Bs</span>
 
             </div>
 
             <div class="kpi-card">
 
-                <h2>185</h2>
+                <h2>12.460,00</h2>
 
-                <span>Empleados</span>
+                <span>Pendientes a regularizar Bs</span>
 
             </div>
 
             <div class="kpi-card">
 
-                <h2>98%</h2>
+                <h2>29.380,00</h2>
 
-                <span>Nivel de Servicio</span>
+                <span>Faltantes Bs</span>
+
+            </div>
+
+            <div class="kpi-card">
+
+                <h2>501.420,00</h2>
+
+                <span>Recaudacion Bs</span>
 
             </div>
 
