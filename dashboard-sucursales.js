@@ -62,7 +62,7 @@ function dashboardEjecutivo(){
 
     <iframe
         title="Devoluciones"
-        src="https://app.powerbi.com/view?r=eyJrIjoiOTllMTg3YTQtZTZhOS00ZGI0LTg0NjAtODRhM2MxMjEyZmMxIiwidCI6Ijg4M2QyNDk1LTQ3OGEtNGZhZC04ZDllLTJhZTIzMDIzYzVmMSIsImMiOjR9"
+        src="https://app.powerbi.com/view?r=eyJrIjoiYWZjOTZiZGEtYTlhZi00ODBlLWJmMGYtY2YzMzJmZGNjYmUwIiwidCI6Ijg4M2QyNDk1LTQ3OGEtNGZhZC04ZDllLTJhZTIzMDIzYzVmMSIsImMiOjR9"
         allowfullscreen>
     </iframe>
 
