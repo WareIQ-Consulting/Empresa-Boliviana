@@ -26,7 +26,7 @@ function dashboardEjecutivo(){
 
             <div class="kpi-card">
 
-                <h2>756.300,00</h2>
+                <h2>2.100.000,00</h2>
 
                 <span>Valor de agencias Bs</span>
 
@@ -34,7 +34,7 @@ function dashboardEjecutivo(){
 
             <div class="kpi-card">
 
-                <h2>12.460,00</h2>
+                <h2>13.410,00</h2>
 
                 <span>Pendientes a regularizar Bs</span>
 
@@ -42,7 +42,7 @@ function dashboardEjecutivo(){
 
             <div class="kpi-card">
 
-                <h2>29.380,00</h2>
+                <h2>56.440,00</h2>
 
                 <span>Faltantes Bs</span>
 
@@ -50,7 +50,7 @@ function dashboardEjecutivo(){
 
             <div class="kpi-card">
 
-                <h2>501.420,00</h2>
+                <h2>754.660,00</h2>
 
                 <span>Recaudacion Bs</span>
 
