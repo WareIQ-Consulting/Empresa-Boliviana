@@ -12,12 +12,27 @@ window.addEventListener("scroll", function(){
 // USUARIOS DEL SISTEMA
 // ==============================
 
+
 const usuarios = [
 
     {
         empresa: "Compañía de Alimentos LTDA. (Bolivia)",
         usuario: "admin_alimentos",
         password: "123456",
+        dashboard: "apps-alimentos.html"
+    },
+
+    {
+        empresa: "Compañía de Alimentos LTDA. (Bolivia)",
+        usuario: "Adalid_Ajpe",
+        password: "246810",
+        dashboard: "apps-alimentos.html"
+    },
+
+    {
+        empresa: "Compañía de Alimentos LTDA. (Bolivia)",
+        usuario: "Marcelo_Rios",
+        password: "GerenciaADM",
         dashboard: "apps-alimentos.html"
     },
 
@@ -43,6 +58,7 @@ const usuarios = [
     }
 
 ];
+
 
 // ==============================
 //  MODAL LOGIN CONTROL
